@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Lock, User, Eye, EyeOff, Globe, CheckCircle } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
+import { Link } from "react-router-dom";
+
 
 interface RegisterProps {
   onSwitchToLogin: () => void;
@@ -253,17 +255,17 @@ const Register: React.FC<RegisterProps> = ({ onSwitchToLogin }) => {
           </button>
         </form>
 
-        <div className="mt-6 text-center">
-          <p className="text-gray-600 dark:text-gray-400">
-            Already have an account?{' '}
-            <button
-              onClick={onSwitchToLogin}
-              className="text-blue-600 hover:text-blue-700 font-medium"
-            >
-              Sign in
-            </button>
-          </p>
-        </div>
+<div className="mt-6 text-center">
+  <p className="text-gray-600 dark:text-gray-400">
+    Already have an account?{" "}
+    <Link
+      to="/login"
+      className="text-blue-600 hover:text-blue-700 font-medium"
+    >
+      Sign in
+    </Link>
+  </p>
+</div>
       </motion.div>
     </div>
   );

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Lock, Eye, EyeOff, Globe } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
+import { Link } from "react-router-dom";
 
 interface LoginProps {
   onToggleMode: () => void;
@@ -105,12 +106,12 @@ const Login: React.FC<LoginProps> = ({ onToggleMode }) => {
         <div className="mt-6 text-center">
           <p className="text-gray-600 dark:text-gray-400">
             Don't have an account?{' '}
-            <button
-              onClick={onToggleMode}
-              className="text-blue-600 hover:text-blue-700 font-medium"
-            >
-              Sign up
-            </button>
+<Link
+  to="/signup"
+  className="text-blue-600 hover:text-blue-700 font-medium"
+>
+  Sign up
+</Link>
           </p>
         </div>
       </motion.div>

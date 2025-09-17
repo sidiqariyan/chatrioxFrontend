@@ -71,7 +71,7 @@ const [isCreatingCampaign, setIsCreatingCampaign] = useState(false);
     'Content-Type': 'application/json'
   });
 
-  const getApiUrl = () => import.meta.env.VITE_API_URL || 'http://localhost:5000';
+  const getApiUrl = () => 'https://chatriox.com';
 
   // Fetch SMTP configurations
   const fetchSmtpConfigs = async () => {
